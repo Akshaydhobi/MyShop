@@ -1,0 +1,308 @@
+
+/* =========================================
+   MYSHOP CUSTOMER INTERFACE
+   BLACK + GOLD THEME
+========================================= */
+
+.customer-layout,
+.customer-layout * {
+  box-sizing: border-box;
+}
+
+.customer-layout {
+  --customer-gold: #d4af37;
+  --customer-gold-light: #f5d76e;
+  --customer-black: #101010;
+  --customer-dark: #181818;
+  --customer-card: #202020;
+  --customer-white: #ffffff;
+
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #101010 !important;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.customer-layout .customer-header {
+  min-height: 85px;
+  width: 100%;
+  padding: 12px 5%;
+  background: #080808 !important;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  border-bottom: 2px solid var(--customer-gold);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.customer-layout .customer-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+}
+
+.customer-layout .customer-logo-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #f5d76e, #b38b16);
+  color: #111111;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.customer-layout .customer-logo h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 26px;
+  letter-spacing: -1px;
+}
+
+.customer-layout .customer-logo h2 span {
+  color: var(--customer-gold);
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.customer-layout .customer-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.customer-layout .customer-navigation button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: #dddddd;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.customer-layout .customer-navigation button:hover {
+  background: #292316;
+  color: var(--customer-gold-light);
+}
+
+.customer-layout .customer-navigation button.active {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: rgba(212, 175, 55, 0.5);
+  color: var(--customer-gold-light);
+}
+
+/* CART COUNT */
+
+.customer-layout .cart-count {
+  min-width: 21px;
+  height: 21px;
+  padding: 2px 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: var(--customer-gold);
+  color: #111111;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* =========================================
+   CUSTOMER ACCOUNT
+========================================= */
+
+.customer-layout .customer-account {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.customer-layout .customer-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.customer-layout .customer-avatar {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f5d76e, #b38b16);
+  color: #111111;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.customer-layout .customer-profile small {
+  display: block;
+  margin-bottom: 4px;
+  color: #aaaaaa;
+  font-size: 10px;
+}
+
+.customer-layout .customer-profile strong {
+  display: block;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+/* LOGOUT */
+
+.customer-layout .customer-logout {
+  padding: 10px 17px;
+  border: 1px solid var(--customer-gold);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--customer-gold);
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.customer-layout .customer-logout:hover {
+  background: var(--customer-gold);
+  color: #111111;
+}
+
+/* =========================================
+   MAIN CUSTOMER BACKGROUND
+========================================= */
+
+.customer-layout .customer-main {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 70vh;
+  padding: 25px 4%;
+  background: #101010 !important;
+  color: #ffffff;
+}
+
+/* =========================================
+   CUSTOMER FOOTER
+========================================= */
+
+.customer-layout .customer-footer {
+  padding: 20px;
+  background: #080808 !important;
+  border-top: 1px solid #39301b;
+  text-align: center;
+}
+
+.customer-layout .customer-footer p {
+  margin: 0;
+  color: #aaaaaa;
+  font-size: 12px;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .customer-layout .customer-header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 15px 3%;
+  }
+
+  .customer-layout .customer-navigation {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .customer-layout .customer-main {
+    padding: 20px 3%;
+  }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .customer-layout .customer-header {
+    gap: 14px;
+  }
+
+  .customer-layout .customer-logo h2 {
+    font-size: 22px;
+  }
+
+  .customer-layout .customer-logo-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .customer-layout .customer-navigation {
+    gap: 4px;
+  }
+
+  .customer-layout .customer-navigation button {
+    padding: 9px 8px;
+    font-size: 11px;
+    gap: 4px;
+  }
+
+  .customer-layout .customer-profile {
+    gap: 6px;
+  }
+
+  .customer-layout .customer-profile small {
+    display: none;
+  }
+
+  .customer-layout .customer-profile strong {
+    max-width: 75px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .customer-layout .customer-avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .customer-layout .customer-logout {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .customer-layout .customer-account {
+    gap: 8px;
+  }
+
+  .customer-layout .customer-main {
+    padding: 15px 10px;
+  }
+}
