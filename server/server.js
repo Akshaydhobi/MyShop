@@ -23,11 +23,12 @@ const app = express();
 // Middleware
 app.use(helmet());
 
+
 app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://YOUR-FRONTEND-NAME.pages.dev"
+      "https://myshop-client-pi.vercel.app"
     ],
     methods: ["GET", "POST", "PUT", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"]
