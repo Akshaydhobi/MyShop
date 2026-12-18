@@ -131,7 +131,7 @@ npm run dev
 
 Backend runs at:
 
-`http://localhost:5000`
+`https://myshop-api-axo5.onrender.com`
 
 ### 5. Install Frontend Dependencies
 

@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./orders.css";
 
-const ORDERS_API = "http://localhost:5000/api/orders/myorders";
+const ORDERS_API = "https://myshop-api-axo5.onrender.com/api/orders/myorders";
 
 function Orders({ token }) {
   const [orders, setOrders] = useState([]);

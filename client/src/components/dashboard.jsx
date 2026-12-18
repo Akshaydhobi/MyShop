@@ -19,8 +19,8 @@ function Dashboard({ token }) {
         };
 
         const [orderResponse, productResponse] = await Promise.all([
-          fetch("http://localhost:5000/api/orders", { headers }),
-          fetch("http://localhost:5000/api/products", { headers })
+          fetch("https://myshop-api-axo5.onrender.com/api/orders", { headers }),
+          fetch("https://myshop-api-axo5.onrender.com/api/products", { headers })
         ]);
 
         const orderData = await orderResponse.json();

@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import "./adminproducts.css";
 
-const API_URL = "http://localhost:5000/api/products";
+const API_URL = "https://myshop-api-axo5.onrender.com/api/products";
 
 function AdminProducts({ token }) {
   const [products, setProducts] = useState([]);

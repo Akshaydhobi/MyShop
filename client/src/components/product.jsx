@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import "./product.css";
 import Checkout from "./checkout";
 
-const API_URL = "http://localhost:5000/api/products";
+const API_URL = "https://myshop-api-axo5.onrender.com/api/products";
 
 function Product({
   token,

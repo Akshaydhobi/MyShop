@@ -2,7 +2,7 @@
 import { useMemo, useState } from "react";
 import "./checkout.css";
 
-const ORDER_API = "http://localhost:5000/api/orders";
+const ORDER_API = "https://myshop-api-axo5.onrender.com/api/orders";
 
 function Checkout({ token, cart, onOrderPlaced }) {
   const [formData, setFormData] = useState({

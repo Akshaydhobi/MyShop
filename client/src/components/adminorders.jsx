@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./adminorders.css";
 
-const ORDER_API = "http://localhost:5000/api/orders";
+const ORDER_API = "https://myshop-api-axo5.onrender.com/api/orders";
 
 const ORDER_STATUSES = [
   "Pending",
